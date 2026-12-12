@@ -1,0 +1,15 @@
+[theme]
+base="dark"
+primaryColor="#39D5FF"
+backgroundColor="#07111F"
+secondaryBackgroundColor="#101F33"
+textColor="#F8FAFC"
+borderColor="#26384D"
+codeBackgroundColor="#152840"
+font="sans serif"
+[server]
+headless=true
+enableCORS=false
+maxUploadSize=25
+[browser]
+gatherUsageStats=false
